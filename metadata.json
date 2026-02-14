@@ -1,0 +1,7 @@
+{
+  "name": "Chapel of Mary Mother of the Church",
+  "description": "A comprehensive membership management system for the Chapel of Mary Mother of the Church, catering to Students, Staff, and Outsiders with Mass intention booking, payment tracking, and administrative controls.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
